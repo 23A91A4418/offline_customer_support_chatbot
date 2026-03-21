@@ -1,4 +1,4 @@
-# 🛡️ Offline AI Customer Support Chatbot
+# Offline AI Customer Support Chatbot
 
 An entirely localized, privacy-first customer support chatbot built utilizing Meta's **Llama 3.2 (3B)** and **Ollama**. 
 
@@ -6,7 +6,7 @@ This project explores how e-commerce companies can leverage powerful Large Langu
 
 ---
 
-## 🎯 Project Overview
+## Project Overview
 
 In the modern e-commerce landscape, privacy is a massive concern under regulations like GDPR and CCPA. By running an AI model on-premise, companies eliminate third-party data breaches. 
 
@@ -17,7 +17,7 @@ This repository tests the feasibility of local AI support by:
 
 ---
 
-## 🛠️ Tech Stack & Key Concepts
+## Tech Stack & Key Concepts
 
 - **[Ollama](https://ollama.com/)**: A lightweight inference engine that runs LLMs natively on your own hardware, exposing a secure, local API.
 - **Llama 3.2 (3B)**: Meta's open-weights model, optimized specifically to run quickly on standard consumer laptops without needing an expensive GPU.
@@ -27,7 +27,7 @@ This repository tests the feasibility of local AI support by:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 - **`chatbot.py`**: The core Python orchestration script. Connects to Ollama, parses the prompts, iterates over 20 test queries, and generates answers.
 - **`prompts/`**: 
@@ -40,6 +40,6 @@ This repository tests the feasibility of local AI support by:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Want to run this entirely on your own computer? Check out the **[setup.md](setup.md)** file for a quick 5-minute installation guide!
